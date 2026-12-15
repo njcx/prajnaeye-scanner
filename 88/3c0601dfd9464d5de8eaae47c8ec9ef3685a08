@@ -1,0 +1,224 @@
+.gitignore
+  h_df2ebcf7615d4f 1-22
+.prajnaeye/skills/code-review/SKILL.md
+  h_df2ebcf7615d4f 1-43
+AGENT.md
+  h_df2ebcf7615d4f 1-23
+Makefile
+  h_df2ebcf7615d4f 1-92
+examples/mcp/docker_list.py
+  h_df2ebcf7615d4f 1-31
+examples/mcp/prajnaeye.mcp.example.json
+  h_df2ebcf7615d4f 1-36
+examples/mcp/smoke.py
+  h_df2ebcf7615d4f 1-58
+examples/mcp/stdio.py
+  h_df2ebcf7615d4f 1-46
+examples/mcp/weather.py
+  h_df2ebcf7615d4f 1-41
+examples/scan-target/main.go
+  h_df2ebcf7615d4f 1-80
+examples/supervisor/io.prajnaeye.serve.plist
+  h_df2ebcf7615d4f 1-21
+examples/supervisor/prajnaeye.service
+  h_df2ebcf7615d4f 1-12
+examples/supervisor/server.env.example
+  h_df2ebcf7615d4f 1-9
+examples/supervisor/server.example.json
+  h_df2ebcf7615d4f 1-12
+go.mod
+  h_df2ebcf7615d4f 1-3
+internal/agent/loop.go
+  h_df2ebcf7615d4f 1-354
+internal/agent/loop_test.go
+  h_df2ebcf7615d4f 1-266
+internal/agent/prompt.go
+  h_df2ebcf7615d4f 1-100
+internal/agent/session.go
+  h_df2ebcf7615d4f 1-68
+internal/app/app.go
+  h_df2ebcf7615d4f 1-270
+internal/app/app_test.go
+  h_df2ebcf7615d4f 1-79
+internal/app/server.go
+  h_df2ebcf7615d4f 1-115
+internal/app/server_test.go
+  h_df2ebcf7615d4f 1-74
+internal/cli/cli.go
+  h_df2ebcf7615d4f 1-111
+internal/cli/lineedit.go
+  h_df2ebcf7615d4f 1-292
+internal/cli/lineedit_test.go
+  h_df2ebcf7615d4f 1-81
+internal/cli/render.go
+  h_df2ebcf7615d4f 1-187
+internal/cli/repl.go
+  h_df2ebcf7615d4f 1-172
+internal/cli/scan.go
+  h_df2ebcf7615d4f 1-111
+internal/cli/serve.go
+  h_df2ebcf7615d4f 1-82
+internal/cli/serve_http.go
+  h_df2ebcf7615d4f 1-43
+internal/cli/term_unix.go
+  h_df2ebcf7615d4f 1-73
+internal/cli/term_windows.go
+  h_df2ebcf7615d4f 1-30
+internal/config/config.go
+  h_df2ebcf7615d4f 1-289
+internal/config/config_test.go
+  h_df2ebcf7615d4f 1-92
+internal/config/server.go
+  h_df2ebcf7615d4f 1-84
+internal/llm/anthropic.go
+  h_df2ebcf7615d4f 1-378
+internal/llm/openai.go
+  h_df2ebcf7615d4f 1-405
+internal/llm/provider.go
+  h_df2ebcf7615d4f 1-33
+internal/llm/provider_test.go
+  h_df2ebcf7615d4f 1-182
+internal/llm/stream.go
+  h_df2ebcf7615d4f 1-223
+internal/llm/types.go
+  h_df2ebcf7615d4f 1-274
+internal/mcp/client.go
+  h_df2ebcf7615d4f 1-334
+internal/mcp/jsonrpc.go
+  h_df2ebcf7615d4f 1-207
+internal/mcp/manager.go
+  h_df2ebcf7615d4f 1-116
+internal/mcp/mcp_test.go
+  h_df2ebcf7615d4f 1-115
+internal/mcp/proc.go
+  h_df2ebcf7615d4f 1-32
+internal/mcp/proc_unix.go
+  h_df2ebcf7615d4f 1-23
+internal/mcp/proc_windows.go
+  h_df2ebcf7615d4f 1-13
+internal/mcp/remote.go
+  h_df2ebcf7615d4f 1-384
+internal/mcp/remote_integration_test.go
+  h_df2ebcf7615d4f 1-192
+internal/memory/memory.go
+  h_df2ebcf7615d4f 1-190
+internal/scanner/approval.go
+  h_df2ebcf7615d4f 1-105
+internal/scanner/approval_test.go
+  h_df2ebcf7615d4f 1-125
+internal/scanner/dial.go
+  h_df2ebcf7615d4f 1-84
+internal/scanner/diff.go
+  h_df2ebcf7615d4f 1-99
+internal/scanner/diff_test.go
+  h_df2ebcf7615d4f 1-84
+internal/scanner/findings.go
+  h_df2ebcf7615d4f 1-361
+internal/scanner/findings_test.go
+  h_df2ebcf7615d4f 1-195
+internal/scanner/http_request.go
+  h_df2ebcf7615d4f 1-311
+internal/scanner/http_request_test.go
+  h_df2ebcf7615d4f 1-322
+internal/scanner/notify.go
+  h_df2ebcf7615d4f 1-75
+internal/scanner/notify_test.go
+  h_df2ebcf7615d4f 1-78
+internal/scanner/prompt.go
+  h_df2ebcf7615d4f 1-74
+internal/scanner/ratelimit.go
+  h_df2ebcf7615d4f 1-55
+internal/scanner/report.go
+  h_df2ebcf7615d4f 1-159
+internal/scanner/report_test.go
+  h_df2ebcf7615d4f 1-123
+internal/scanner/run.go
+  h_df2ebcf7615d4f 1-259
+internal/scanner/run_test.go
+  h_df2ebcf7615d4f 1-173
+internal/scanner/scope.go
+  h_df2ebcf7615d4f 1-243
+internal/scanner/scope_test.go
+  h_df2ebcf7615d4f 1-160
+internal/scanner/session.go
+  h_df2ebcf7615d4f 1-46
+internal/scanner/skills/active-scan-safety.md
+  h_df2ebcf7615d4f 1-31
+internal/scanner/skills/api-recon.md
+  h_df2ebcf7615d4f 1-25
+internal/scanner/skills/finding-evidence.md
+  h_df2ebcf7615d4f 1-30
+internal/scanner/skills/sqli-detection.md
+  h_df2ebcf7615d4f 1-27
+internal/scanner/skills/web-recon.md
+  h_df2ebcf7615d4f 1-26
+internal/scanner/skills/xss-detection.md
+  h_df2ebcf7615d4f 1-28
+internal/scanner/traffic.go
+  h_df2ebcf7615d4f 1-165
+internal/server/response.go
+  h_df2ebcf7615d4f 1-141
+internal/server/server.go
+  h_df2ebcf7615d4f 1-264
+internal/server/server_test.go
+  h_df2ebcf7615d4f 1-159
+internal/skills/skills.go
+  h_df2ebcf7615d4f 1-248
+internal/skills/skills_test.go
+  h_df2ebcf7615d4f 1-108
+internal/skills/tool.go
+  h_df2ebcf7615d4f 1-88
+internal/tools/exec.go
+  h_df2ebcf7615d4f 1-124
+internal/tools/fs.go
+  h_df2ebcf7615d4f 1-298
+internal/tools/grep.go
+  h_df2ebcf7615d4f 1-306
+internal/tools/json.go
+  h_df2ebcf7615d4f 1-11
+internal/tools/list.go
+  h_df2ebcf7615d4f 1-234
+internal/tools/proc_unix.go
+  h_df2ebcf7615d4f 1-26
+internal/tools/proc_windows.go
+  h_df2ebcf7615d4f 1-15
+internal/tools/question.go
+  h_df2ebcf7615d4f 1-108
+internal/tools/registry.go
+  h_df2ebcf7615d4f 1-157
+internal/tools/schema.go
+  h_df2ebcf7615d4f 1-92
+internal/tools/todo.go
+  h_df2ebcf7615d4f 1-155
+internal/tools/tools_test.go
+  h_df2ebcf7615d4f 1-169
+internal/tools/web_fetch.go
+  h_df2ebcf7615d4f 1-152
+internal/tools/web_search.go
+  h_df2ebcf7615d4f 1-108
+prajnaeye.example.json
+  h_df2ebcf7615d4f 1-51
+skills/python-csv-summary/SKILL.md
+  h_df2ebcf7615d4f 1-6
+skills/python-csv-summary/sample.csv
+  h_df2ebcf7615d4f 1-3
+skills/python-csv-summary/scripts/run.py
+  h_df2ebcf7615d4f 1-8
+skills/python-json-inspect/SKILL.md
+  h_df2ebcf7615d4f 1-6
+skills/python-json-inspect/sample.json
+  h_df2ebcf7615d4f 1
+skills/python-json-inspect/scripts/run.py
+  h_df2ebcf7615d4f 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "883c0601dfd9464d5de8eaae47c8ec9ef3685a08",
+  "prompts": {},
+  "humans": {
+    "h_df2ebcf7615d4f": {
+      "author": "njcx <njcx86@gmail.com>"
+    }
+  }
+}
